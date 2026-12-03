@@ -6,9 +6,9 @@ require (
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 	github.com/openshift/api v0.0.0-20260610142756-120a096a2850
-	k8s.io/api v0.35.10
+	k8s.io/api v0.35.11
 	k8s.io/apimachinery v0.35.11
-	k8s.io/client-go v0.35.10
+	k8s.io/client-go v0.35.11
 	k8s.io/utils v0.0.0-20251002143259-bc988d571ff4
 	open-cluster-management.io/api v1.4.0
 	open-cluster-management.io/cluster-permission v0.17.0
@@ -92,7 +92,7 @@ require (
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
-	golang.org/x/tools v0.52.1-0.20261106145633-d407941a339a // indirect
+	golang.org/x/tools v0.53.0 // indirect
 	gomodules.xyz/jsonpatch/v2 v2.5.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261110000943-09e21b237f2c // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261104224025-d1e00e9f33ab // indirect
@@ -100,9 +100,9 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
-	k8s.io/apiextensions-apiserver v0.35.10 // indirect
-	k8s.io/apiserver v0.35.10 // indirect
-	k8s.io/component-base v0.35.10 // indirect
+	k8s.io/apiextensions-apiserver v0.35.11 // indirect
+	k8s.io/apiserver v0.35.11 // indirect
+	k8s.io/component-base v0.35.11 // indirect
 	k8s.io/klog/v2 v2.130.1 // indirect
 	k8s.io/kube-openapi v0.0.0-20250910181357-589584f1c912 // indirect
 	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.33.1 // indirect
