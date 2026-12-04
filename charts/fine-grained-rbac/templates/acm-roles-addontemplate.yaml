@@ -773,16 +773,38 @@ spec:
               - update
               - patch
               - delete
+            # HCP from-hub create: ensure hosting Namespace exists (handleCreate step 0).
             - apiGroups:
               - ""
               resources:
               - namespaces
+              verbs:
+              - get
+              - list
+              - watch
+              - create
+            - apiGroups:
+              - ""
+              resources:
               - events
               - pods
               verbs:
               - get
               - list
               - watch
+            # HCP from-hub create: ExtraObjects Roles (e.g. Agent capi-provider-role).
+            - apiGroups:
+              - rbac.authorization.k8s.io
+              resources:
+              - roles
+              verbs:
+              - get
+              - list
+              - watch
+              - create
+              - update
+              - patch
+              - delete
             - apiGroups:
               - events.k8s.io
               resources:
