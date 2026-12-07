@@ -773,10 +773,19 @@ spec:
               - update
               - patch
               - delete
+            # HCP from-hub create: ensure hosting Namespace exists (handleCreate step 0).
             - apiGroups:
               - ""
               resources:
               - namespaces
+              verbs:
+              - get
+              - list
+              - watch
+              - create
+            - apiGroups:
+              - ""
+              resources:
               - events
               - pods
               verbs:
