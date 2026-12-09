@@ -123,7 +123,8 @@ spec:
             - apiGroups:
               - template.openshift.io
               resources:
-              - '*'
+              - templates
+              - processedtemplates
               verbs:
               - get
               - list
@@ -281,7 +282,8 @@ spec:
             - apiGroups:
               - template.openshift.io
               resources:
-              - '*'
+              - templates
+              - processedtemplates
               verbs:
               - get
               - list
@@ -393,7 +395,8 @@ spec:
             - apiGroups:
               - template.openshift.io
               resources:
-              - '*'
+              - templates
+              - processedtemplates
               verbs:
               - get
               - list
@@ -571,7 +574,8 @@ spec:
             - apiGroups:
               - template.openshift.io
               resources:
-              - '*'
+              - templates
+              - processedtemplates
               verbs:
               - get
               - list
