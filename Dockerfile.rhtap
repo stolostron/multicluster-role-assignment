@@ -1,4 +1,4 @@
-ARG GO_VERSION=1.26
+ARG GO_VERSION=1.27
 FROM registry.redhat.io/openshift/golang-builder:golang-builder-v${GO_VERSION}-rhel9 AS builder
 
 WORKDIR /workspace
