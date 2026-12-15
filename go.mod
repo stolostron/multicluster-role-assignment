@@ -1,6 +1,6 @@
 module github.com/stolostron/multicluster-role-assignment
 
-go 1.27.5
+go 1.27.4
 
 require (
 	github.com/onsi/ginkgo/v2 v2.36.0
